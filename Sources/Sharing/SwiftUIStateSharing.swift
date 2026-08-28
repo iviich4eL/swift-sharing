@@ -1,4 +1,4 @@
-#if canImport(SwiftUI)
+#if canImport(SwiftUI) && !TARGET_OS_ANDROID
   public import SwiftUI
 
   extension State {
